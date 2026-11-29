@@ -1,5 +1,5 @@
 {
- "next_number": 69,
+ "next_number": 71,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -68,7 +68,9 @@
   "065": "horloge coupée en deux d'un trait droit, même somme des deux côtés : entre le 3 et le 4 et entre le 9 et le 10 (78 / 2 = 39 ; couper « en deux côtés » donne 21 contre 57 ; chaque cran de décalage ajoute 6 : 21, 27, 33, 39)",
   "066": "pizza et trois coups de couteau droits : 7 parts au maximum (pas 6 ; chaque coup doit croiser tous les précédents, le n-ième ajoute n parts : 2, 4, 7, 11)",
   "067": "tour de Hanoï à 64 disques d'or (un déplacement par seconde) : 2^64 − 1 ≈ 18,4 milliards de milliards de coups ≈ 585 milliards d'années (1 disque : 1 coup, 2 : 3, 3 : 7, 4 : 15 ; on double et on ajoute 1), contre 14 milliards d'années pour l'univers",
-  "068": "loi de Benford : le premier chiffre d'un nombre est 1 dans ≈ 30 % des cas (log10(1+1/d)), 9 dans moins de 5 % ; une somme qui grandit met longtemps à passer de 1 000 à 2 000 (+100 %) et peu à passer de 9 000 à 10 000 (+11 %) ; sert à repérer les faux chiffres"
+  "068": "loi de Benford : le premier chiffre d'un nombre est 1 dans ≈ 30 % des cas (log10(1+1/d)), 9 dans moins de 5 % ; une somme qui grandit met longtemps à passer de 1 000 à 2 000 (+100 %) et peu à passer de 9 000 à 10 000 (+11 %) ; sert à repérer les faux chiffres",
+  "069": "chevaliers et menteurs : Ana dit « nous sommes tous les deux menteurs » : Ana ment (si elle était honnête sa phrase serait vraie, donc menteuse : contradiction), donc Léo est honnête",
+  "070": "anneau de serviette (napkin ring) : bille percée de part en part laissant une bague de 6 cm de haut : volume = pi × h³ / 6 = 36 pi ≈ 113 cm³, identique quelle que soit la taille de la bille (orange ou bille de 10 km)"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -134,7 +136,9 @@
   "qu'est-ce qui a des touches mais n'ouvre aucune porte : un clavier (ou un piano)",
   "suite U, D, T, Q, C, S, S, H : N (initiales de un, deux, trois… neuf)",
   "plus grande que la tour Eiffel, je ne pèse rien : son ombre",
-  "12 ans et 4 ans : dans 4 ans (16 et 8) j'aurai le double de l'âge de mon frère"
+  "12 ans et 4 ans : dans 4 ans (16 et 8) j'aurai le double de l'âge de mon frère",
+  "bateau + échelle de 10 barreaux, marée +2 m : toujours 1 barreau mouillé (le bateau monte avec l'eau)",
+  "train de 100 m, tunnel de 200 m, 10 m/s : 30 secondes pour en sortir entièrement (300 m)"
  ],
  "horaires": {
   "2026-10-31": [
@@ -400,6 +404,15 @@
    "story_a1": "20:11",
    "story_a2": "20:43",
    "note": "Dimanche. Stock vide (la 021 est déjà publiée) : 067 + 068 fabriquées. Minutes différentes de la veille (11:41/18:23). Mode routine automatique. Voix 067 : appel « enregistre » ; 068 : appel « envoie »."
+  },
+  "2026-11-30": {
+   "reel_069": "12:08",
+   "reel_070": "18:41",
+   "story_q1": "12:38",
+   "story_q2": "19:11",
+   "story_a1": "20:27",
+   "story_a2": "20:52",
+   "note": "Lundi. Stock vide : 069 + 070 fabriquées. Minutes différentes de la veille (10:37/19:14). Mode routine automatique. Voix 069 : appel « enregistre » ; 070 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -546,6 +559,18 @@
    "accroche": "Quel chiffre commence le plus de nombres ?",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 56.2
+  },
+  "069": {
+   "type": "logique (chevaliers et menteurs, paradoxe)",
+   "accroche": "Un des deux ment. Ou les deux ?",
+   "appel": "enregistre",
+   "duree_s": 56.8
+  },
+  "070": {
+   "type": "géométrie (volume, intuition piégée : anneau de serviette)",
+   "accroche": "Deux billes percées : laquelle garde le plus ?",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 58.1
   }
  }
 }
