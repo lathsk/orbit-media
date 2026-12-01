@@ -1,5 +1,5 @@
 {
-  "next_number": 73,
+  "next_number": 75,
   "published_or_made": {
     "001": "chameaux (héritage de chameaux)",
     "002": "énigme (voir miniatures)",
@@ -72,7 +72,9 @@
     "069": "chevaliers et menteurs : Ana dit « nous sommes tous les deux menteurs » : Ana ment (si elle était honnête sa phrase serait vraie, donc menteuse : contradiction), donc Léo est honnête",
     "070": "anneau de serviette (napkin ring) : bille percée de part en part laissant une bague de 6 cm de haut : volume = pi × h³ / 6 = 36 pi ≈ 113 cm³, identique quelle que soit la taille de la bille (orange ou bille de 10 km)",
     "071": "hôtel de Hilbert : hôtel infini complet, un client arrive : oui, chacun passe dans la chambre suivante (n → n+1), la chambre 1 se libère ; bus infini : chacun double son numéro (n → 2n), les chambres impaires se libèrent",
-    "072": "trois pièces lancées : proba que les trois soient identiques = 1/4 (2 résultats sur 8), pas 1/2 (piège : la paire est choisie après coup ; 1/2 × 1/2)"
+    "072": "trois pièces lancées : proba que les trois soient identiques = 1/4 (2 résultats sur 8), pas 1/2 (piège : la paire est choisie après coup ; 1/2 × 1/2)",
+    "073": "100 pièces, les yeux bandés (10 côté pile) : deux tas avec autant de piles = tas de 10 pièces retournées (k piles dans le petit tas, 10-k dans le gros ; après retournement, 10-k des deux côtés)",
+    "074": "trois dés, 9 ou 10 (problème de Galilée) : 10 sort plus souvent (27/216 = 12,5 % contre 25/216 = 11,6 %) ; 6 combinaisons chacun mais 25 et 27 arrangements (dés distincts)"
   },
   "also_made_not_published": [
     "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -142,7 +144,9 @@
     "bateau + échelle de 10 barreaux, marée +2 m : toujours 1 barreau mouillé (le bateau monte avec l'eau)",
     "train de 100 m, tunnel de 200 m, 10 m/s : 30 secondes pour en sortir entièrement (300 m)",
     "Léa a 2 frères, chaque frère a 2 sœurs : 4 enfants (2 filles, 2 garçons)",
-    "suite 1, 3, 6, 10, 15 : 21 (on ajoute 2, 3, 4, 5, 6)"
+    "suite 1, 3, 6, 10, 15 : 21 (on ajoute 2, 3, 4, 5, 6)",
+    "5 pommes, 5 personnes, chacune en prend 1, 1 reste dans le panier : le dernier prend le panier avec la pomme",
+    "huit 8 et des + pour faire 1000 : 888 + 88 + 8 + 8 + 8"
   ],
   "horaires": {
     "2026-10-31": [
@@ -426,6 +430,15 @@
       "story_a1": "20:14",
       "story_a2": "20:41",
       "note": "Mardi. Stock vide : 071 + 072 fabriquées. Minutes différentes de la veille (12:08/18:41). Mode routine automatique. Voix 071 : appel « enregistre » ; 072 : appel « envoie »."
+    },
+    "2026-12-02": {
+      "reel_073": "11:52",
+      "reel_074": "18:34",
+      "story_q1": "12:22",
+      "story_q2": "19:04",
+      "story_a1": "20:19",
+      "story_a2": "20:46",
+      "note": "Mercredi. Stock vide : 073 + 074 fabriquées. Minutes différentes de la veille (10:46/19:23). Mode routine automatique. Voix 073 : appel « enregistre » ; 074 : appel « envoie »."
     }
   },
   "boost_tracking": {
@@ -596,6 +609,18 @@
       "accroche": "Trois pièces lancées : tu vas te tromper !",
       "appel": "envoie (à quelqu'un qui va se tromper)",
       "duree_s": 59.38
+    },
+    "073": {
+      "type": "logique (pièces dans le noir, intuition piégée)",
+      "accroche": "Cent pièces, les yeux bandés : impossible ?",
+      "appel": "enregistre",
+      "duree_s": 56.7
+    },
+    "074": {
+      "type": "probabilités / dénombrement (dés de Galilée, intuition piégée)",
+      "accroche": "Trois dés : 9 ou 10, lequel gagne ?",
+      "appel": "envoie (à quelqu'un qui va se tromper)",
+      "duree_s": 58.0
     }
   }
 }
