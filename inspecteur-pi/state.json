@@ -1,5 +1,5 @@
 {
- "next_number": 77,
+ "next_number": 79,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -76,7 +76,9 @@
   "073": "100 pièces, les yeux bandés (10 côté pile) : deux tas avec autant de piles = tas de 10 pièces retournées (k piles dans le petit tas, 10-k dans le gros ; après retournement, 10-k des deux côtés)",
   "074": "trois dés, 9 ou 10 (problème de Galilée) : 10 sort plus souvent (27/216 = 12,5 % contre 25/216 = 11,6 %) ; 6 combinaisons chacun mais 25 et 27 arrangements (dés distincts)",
   "075": "corde en spirale autour d'un poteau (16 m de haut, 3 m de tour, 4 tours) : longueur = 20 m (déroulé = diagonale d'un rectangle 12x16, Pythagore), pas 28",
-  "076": "deux nénuphars au lieu d'un (un seul couvre le lac en 48 jours, la surface double chaque jour) : 47 jours, un seul de moins, pas 24 (la veille de la fin, le lac est à moitié couvert)"
+  "076": "deux nénuphars au lieu d'un (un seul couvre le lac en 48 jours, la surface double chaque jour) : 47 jours, un seul de moins, pas 24 (la veille de la fin, le lac est à moitié couvert)",
+  "077": "Paul regarde Julie, Julie regarde Marc (Paul marié, Marc célibataire) : un marié regarde-t-il un célibataire ? Oui, dans les deux cas (Levesque)",
+  "078": "une pizza de 30 cm ou deux de 20 cm : la grande gagne (900 contre 800, +12,5 %)"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -150,7 +152,9 @@
   "5 pommes, 5 personnes, chacune en prend 1, 1 reste dans le panier : le dernier prend le panier avec la pomme",
   "huit 8 et des + pour faire 1000 : 888 + 88 + 8 + 8 + 8",
   "escargot dans un mur de 10 m (+3 m le jour, -2 m la nuit) : 8 jours",
-  "moitié de 2 + 2 : 3 (la moitié de 2, plus 2)"
+  "moitié de 2 + 2 : 3 (la moitié de 2, plus 2)",
+  "un chat dans chaque coin, chaque chat en voit 3 : 4 chats",
+  "dès qu'on me nomme je disparais : le silence"
  ],
  "horaires": {
   "2026-10-31": [
@@ -452,6 +456,15 @@
    "story_a1": "20:23",
    "story_a2": "20:51",
    "note": "Jeudi. Stock vide : 075 + 076 fabriquées. Minutes différentes de la veille (11:52/18:34). Mode routine automatique. Voix 075 : appel « enregistre » ; 076 : appel « envoie »."
+  },
+  "2026-12-04": {
+   "reel_077": "11:38",
+   "reel_078": "19:12",
+   "story_q1": "12:08",
+   "story_q2": "19:42",
+   "story_a1": "20:17",
+   "story_a2": "20:48",
+   "note": "Vendredi. Stock vide (021 ignorée) : 077 + 078 fabriquées. Minutes différentes de la veille (10:27/18:19)."
   }
  },
  "boost_tracking": {
@@ -646,6 +659,18 @@
    "accroche": "Deux nénuphars au lieu d’un : quelle différence ?",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 57.9
+  },
+  "077": {
+   "type": "logique (raisonnement par cas, intuition piégée)",
+   "accroche": "Presque tout le monde répond faux ici !",
+   "appel": "enregistre",
+   "duree_s": 58.6
+  },
+  "078": {
+   "type": "géométrie (aires, intuition piégée)",
+   "accroche": "Une pizza ou deux ? Tu vas perdre !",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 62.6
   }
  }
 }
