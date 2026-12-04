@@ -1,5 +1,5 @@
 {
- "next_number": 79,
+ "next_number": 81,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -78,7 +78,9 @@
   "075": "corde en spirale autour d'un poteau (16 m de haut, 3 m de tour, 4 tours) : longueur = 20 m (déroulé = diagonale d'un rectangle 12x16, Pythagore), pas 28",
   "076": "deux nénuphars au lieu d'un (un seul couvre le lac en 48 jours, la surface double chaque jour) : 47 jours, un seul de moins, pas 24 (la veille de la fin, le lac est à moitié couvert)",
   "077": "Paul regarde Julie, Julie regarde Marc (Paul marié, Marc célibataire) : un marié regarde-t-il un célibataire ? Oui, dans les deux cas (Levesque)",
-  "078": "une pizza de 30 cm ou deux de 20 cm : la grande gagne (900 contre 800, +12,5 %)"
+  "078": "une pizza de 30 cm ou deux de 20 cm : la grande gagne (900 contre 800, +12,5 %)",
+  "079": "tour de magie abcabc : nombre à 3 chiffres écrit deux fois, divisé par 7, 11, 13 → nombre de départ (×1001 = 7×11×13)",
+  "080": "tournoi de tennis, gagner 2 matchs d'affilée sur 3 : choisir champion-cousin-champion (8/10 et 2/10 : 28,8 % contre 19,2 %)"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -154,7 +156,9 @@
   "escargot dans un mur de 10 m (+3 m le jour, -2 m la nuit) : 8 jours",
   "moitié de 2 + 2 : 3 (la moitié de 2, plus 2)",
   "un chat dans chaque coin, chaque chat en voit 3 : 4 chats",
-  "dès qu'on me nomme je disparais : le silence"
+  "dès qu'on me nomme je disparais : le silence",
+  "j'ai un cou mais pas de tête : une bouteille",
+  "chaussettes dans le noir (10 noires, 10 blanches) : 3 pour une paire"
  ],
  "horaires": {
   "2026-10-31": [
@@ -465,6 +469,15 @@
    "story_a1": "20:17",
    "story_a2": "20:48",
    "note": "Vendredi. Stock vide (021 ignorée) : 077 + 078 fabriquées. Minutes différentes de la veille (10:27/18:19)."
+  },
+  "2026-12-05": {
+   "reel_079": "10:17",
+   "reel_080": "18:26",
+   "story_q1": "10:47",
+   "story_q2": "18:56",
+   "story_a1": "20:22",
+   "story_a2": "20:47",
+   "note": "Samedi. Stock vide (021 ignorée) : 079 + 080 fabriquées. Minutes différentes de la veille (11:38/19:12). 079 : appel « enregistre » ; 080 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -671,6 +684,18 @@
    "accroche": "Une pizza ou deux ? Tu vas perdre !",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 62.6
+  },
+  "079": {
+   "type": "arithmétique (tour de magie, divisibilité)",
+   "accroche": "Je devine ton résultat sans calculer !",
+   "appel": "enregistre",
+   "duree_s": 64.4
+  },
+  "080": {
+   "type": "probabilités / stratégie (intuition piégée)",
+   "accroche": "Affronter deux fois le champion : bonne idée ?",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 67.3
   }
  }
 }
