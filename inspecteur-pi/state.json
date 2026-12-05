@@ -87,7 +87,9 @@
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
  ],
- "errors": [],
+ "errors": [
+  "2026-12-05 22:27 Paris : push de posts.json pendant un run 'publier' → conflit, statuts done perdus pour 079 (tiktok), 080, stories 12-05 q2/a1/a2 (publiés d'après le journal). when repoussé en 2099 pour éviter les doublons. Avant de pousser posts.json, vérifier qu'aucun run 'publier' n'est en cours (gh api repos/lathsk/orbit-auto/actions/runs)."
+ ],
  "stories": [
   "4 fils + 1 soeur (5 enfants)",
   "les pas",
