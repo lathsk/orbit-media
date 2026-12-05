@@ -1,5 +1,5 @@
 {
- "next_number": 81,
+ "next_number": 83,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -80,7 +80,9 @@
   "077": "Paul regarde Julie, Julie regarde Marc (Paul marié, Marc célibataire) : un marié regarde-t-il un célibataire ? Oui, dans les deux cas (Levesque)",
   "078": "une pizza de 30 cm ou deux de 20 cm : la grande gagne (900 contre 800, +12,5 %)",
   "079": "tour de magie abcabc : nombre à 3 chiffres écrit deux fois, divisé par 7, 11, 13 → nombre de départ (×1001 = 7×11×13)",
-  "080": "tournoi de tennis, gagner 2 matchs d'affilée sur 3 : choisir champion-cousin-champion (8/10 et 2/10 : 28,8 % contre 19,2 %)"
+  "080": "tournoi de tennis, gagner 2 matchs d'affilée sur 3 : choisir champion-cousin-champion (8/10 et 2/10 : 28,8 % contre 19,2 %)",
+  "081": "deux triangles 5-5-6 et 5-5-8 : même surface (12 cm², deux moitiés 3-4-5 dans chacun)",
+  "082": "aiguilles d'une horloge : 22 superpositions en 24 h (11 par 12 h), pas 24 (aussi passé en mini-story auparavant)"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -158,7 +160,9 @@
   "un chat dans chaque coin, chaque chat en voit 3 : 4 chats",
   "dès qu'on me nomme je disparais : le silence",
   "j'ai un cou mais pas de tête : une bouteille",
-  "chaussettes dans le noir (10 noires, 10 blanches) : 3 pour une paire"
+  "chaussettes dans le noir (10 noires, 10 blanches) : 3 pour une paire",
+  "j'ai des dents mais je ne mords jamais : un peigne",
+  "la moitié d'un nombre vaut son quart plus 10 : 40"
  ],
  "horaires": {
   "2026-10-31": [
@@ -478,6 +482,15 @@
    "story_a1": "20:22",
    "story_a2": "20:47",
    "note": "Samedi. Stock vide (021 ignorée) : 079 + 080 fabriquées. Minutes différentes de la veille (11:38/19:12). 079 : appel « enregistre » ; 080 : appel « envoie »."
+  },
+  "2026-12-06": {
+   "reel_081": "11:34",
+   "reel_082": "19:07",
+   "story_q1": "12:04",
+   "story_q2": "19:37",
+   "story_a1": "20:21",
+   "story_a2": "20:49",
+   "note": "Dimanche. Stock vide (021 ignorée) : 081 + 082 fabriquées. Minutes différentes de la veille (10:17/18:26). 081 : appel « enregistre » ; 082 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -696,6 +709,18 @@
    "accroche": "Affronter deux fois le champion : bonne idée ?",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 67.3
+  },
+  "081": {
+   "type": "géométrie (aires, intuition piégée)",
+   "accroche": "Quel triangle est le plus grand ? Piège !",
+   "appel": "enregistre",
+   "duree_s": 63.8
+  },
+  "082": {
+   "type": "arithmétique / mouvement (horloge, intuition piégée)",
+   "accroche": "Ton horloge te cache un piège !",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 63.2
   }
  }
 }
