@@ -1,5 +1,5 @@
 {
- "next_number": 83,
+ "next_number": 85,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -82,7 +82,9 @@
   "079": "tour de magie abcabc : nombre à 3 chiffres écrit deux fois, divisé par 7, 11, 13 → nombre de départ (×1001 = 7×11×13)",
   "080": "tournoi de tennis, gagner 2 matchs d'affilée sur 3 : choisir champion-cousin-champion (8/10 et 2/10 : 28,8 % contre 19,2 %)",
   "081": "deux triangles 5-5-6 et 5-5-8 : même surface (12 cm², deux moitiés 3-4-5 dans chacun)",
-  "082": "aiguilles d'une horloge : 22 superpositions en 24 h (11 par 12 h), pas 24 (aussi passé en mini-story auparavant)"
+  "082": "aiguilles d'une horloge : 22 superpositions en 24 h (11 par 12 h), pas 24 (aussi passé en mini-story auparavant)",
+  "083": "cinq phrases sur un mur (la n-ième dit « n phrases sont fausses ») : la quatrième est la seule vraie (deux vraies se contredisent, aucune vraie rendrait la cinquième vraie, donc une seule vraie et quatre fausses)",
+  "084": "village où chaque famille continue jusqu'à avoir un garçon : autant de garçons que de filles (1000 familles : 1000 garçons, 500+250+125+… = 1000 filles ; chaque naissance reste 50/50)"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -164,7 +166,9 @@
   "j'ai un cou mais pas de tête : une bouteille",
   "chaussettes dans le noir (10 noires, 10 blanches) : 3 pour une paire",
   "j'ai des dents mais je ne mords jamais : un peigne",
-  "la moitié d'un nombre vaut son quart plus 10 : 40"
+  "la moitié d'un nombre vaut son quart plus 10 : 40",
+  "père 4 fois mon âge, dans 20 ans le double : 10 ans (père 40, 60 = 2 x 30)",
+  "suite 2, 3, 5, 9, 17 : 33 (on ajoute 1, 2, 4, 8, 16)"
  ],
  "horaires": {
   "2026-10-31": [
@@ -493,6 +497,15 @@
    "story_a1": "20:21",
    "story_a2": "20:49",
    "note": "Dimanche. Stock vide (021 ignorée) : 081 + 082 fabriquées. Minutes différentes de la veille (10:17/18:26). 081 : appel « enregistre » ; 082 : appel « envoie »."
+  },
+  "2026-12-07": {
+   "reel_083": "10:41",
+   "reel_084": "18:49",
+   "story_q1": "11:11",
+   "story_q2": "19:19",
+   "story_a1": "20:26",
+   "story_a2": "20:58",
+   "note": "Lundi. Stock vide (021 ignorée) : 083 + 084 fabriquées. Minutes différentes de la veille (11:34/19:07). 083 : appel « enregistre » ; 084 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -723,6 +736,18 @@
    "accroche": "Ton horloge te cache un piège !",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 63.2
+  },
+  "083": {
+   "type": "logique (auto-référence, 5 phrases qui parlent d'elles-mêmes)",
+   "accroche": "Laquelle de ces phrases dit vrai ?",
+   "appel": "enregistre",
+   "duree_s": 59.7
+  },
+  "084": {
+   "type": "probabilités (famille jusqu'au garçon, intuition piégée)",
+   "accroche": "Plus de garçons ou plus de filles ?",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 63.4
   }
  }
 }
