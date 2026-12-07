@@ -1,5 +1,5 @@
 {
- "next_number": 85,
+ "next_number": 87,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -84,7 +84,9 @@
   "081": "deux triangles 5-5-6 et 5-5-8 : même surface (12 cm², deux moitiés 3-4-5 dans chacun)",
   "082": "aiguilles d'une horloge : 22 superpositions en 24 h (11 par 12 h), pas 24 (aussi passé en mini-story auparavant)",
   "083": "cinq phrases sur un mur (la n-ième dit « n phrases sont fausses ») : la quatrième est la seule vraie (deux vraies se contredisent, aucune vraie rendrait la cinquième vraie, donc une seule vraie et quatre fausses)",
-  "084": "village où chaque famille continue jusqu'à avoir un garçon : autant de garçons que de filles (1000 familles : 1000 garçons, 500+250+125+… = 1000 filles ; chaque naissance reste 50/50)"
+  "084": "village où chaque famille continue jusqu'à avoir un garçon : autant de garçons que de filles (1000 familles : 1000 garçons, 500+250+125+… = 1000 filles ; chaque naissance reste 50/50)",
+  "085": "verre (15 cm de haut, 7 cm de large) et ficelle autour du bord : la ficelle est plus longue que la hauteur (7 x pi = 22 cm)",
+  "086": "paradoxe de Simpson aux paniers : Léa 8/10 puis 36/90, Marc 63/90 puis 3/10 : Léa meilleure chaque jour, Marc meilleur au total (66 % contre 44 %)"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -168,7 +170,9 @@
   "j'ai des dents mais je ne mords jamais : un peigne",
   "la moitié d'un nombre vaut son quart plus 10 : 40",
   "père 4 fois mon âge, dans 20 ans le double : 10 ans (père 40, 60 = 2 x 30)",
-  "suite 2, 3, 5, 9, 17 : 33 (on ajoute 1, 2, 4, 8, 16)"
+  "suite 2, 3, 5, 9, 17 : 33 (on ajoute 1, 2, 4, 8, 16)",
+  "compter les triangles (grand triangle, 2 traits depuis le sommet + 1 trait horizontal) : 12",
+  "bouteille pleine 1000 g, à moitié 600 g : vide 200 g"
  ],
  "horaires": {
   "2026-10-31": [
@@ -506,6 +510,15 @@
    "story_a1": "20:26",
    "story_a2": "20:58",
    "note": "Lundi. Stock vide (021 ignorée) : 083 + 084 fabriquées. Minutes différentes de la veille (11:34/19:07). 083 : appel « enregistre » ; 084 : appel « envoie »."
+  },
+  "2026-12-08": {
+   "reel_085": "11:46",
+   "reel_086": "19:24",
+   "story_q1": "12:16",
+   "story_q2": "19:54",
+   "story_a1": "20:29",
+   "story_a2": "21:03",
+   "note": "Mardi. Stock vide (021 ignorée) : 085 + 086 fabriquées. Minutes différentes de la veille (10:41/18:49). 085 : appel « enregistre » ; 086 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -748,6 +761,18 @@
    "accroche": "Plus de garçons ou plus de filles ?",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 63.4
+  },
+  "085": {
+   "type": "géométrie (circonférence, illusion d'optique, intuition piégée)",
+   "accroche": "Ce verre va tromper tes yeux !",
+   "appel": "enregistre",
+   "duree_s": 65.0
+  },
+  "086": {
+   "type": "statistiques (paradoxe de Simpson, intuition piégée)",
+   "accroche": "Elle gagne deux fois. Gagne-t-elle vraiment ?",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 62.3
   }
  }
 }
