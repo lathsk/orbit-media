@@ -1,5 +1,5 @@
 {
- "next_number": 87,
+ "next_number": 89,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -86,7 +86,9 @@
   "083": "cinq phrases sur un mur (la n-ième dit « n phrases sont fausses ») : la quatrième est la seule vraie (deux vraies se contredisent, aucune vraie rendrait la cinquième vraie, donc une seule vraie et quatre fausses)",
   "084": "village où chaque famille continue jusqu'à avoir un garçon : autant de garçons que de filles (1000 familles : 1000 garçons, 500+250+125+… = 1000 filles ; chaque naissance reste 50/50)",
   "085": "verre (15 cm de haut, 7 cm de large) et ficelle autour du bord : la ficelle est plus longue que la hauteur (7 x pi = 22 cm)",
-  "086": "paradoxe de Simpson aux paniers : Léa 8/10 puis 36/90, Marc 63/90 puis 3/10 : Léa meilleure chaque jour, Marc meilleur au total (66 % contre 44 %)"
+  "086": "paradoxe de Simpson aux paniers : Léa 8/10 puis 36/90, Marc 63/90 puis 3/10 : Léa meilleure chaque jour, Marc meilleur au total (66 % contre 44 %)",
+  "087": "cent fourmis sur une règle d'un mètre (1 m/min, demi-tour à chaque choc) : règle vide en 1 minute au maximum (les chocs équivalent à des fourmis qui se traversent)",
+  "088": "illusion des km par litre : sur 100 km, passer de 4 à 5 km/L économise 5 L (25 → 20), passer de 20 à 50 km/L seulement 3 L (5 → 2)"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -172,7 +174,9 @@
   "père 4 fois mon âge, dans 20 ans le double : 10 ans (père 40, 60 = 2 x 30)",
   "suite 2, 3, 5, 9, 17 : 33 (on ajoute 1, 2, 4, 8, 16)",
   "compter les triangles (grand triangle, 2 traits depuis le sommet + 1 trait horizontal) : 12",
-  "bouteille pleine 1000 g, à moitié 600 g : vide 200 g"
+  "bouteille pleine 1000 g, à moitié 600 g : vide 200 g",
+  "cube peint 3x3x3 coupé en 27 : 12 petits cubes ont 2 faces peintes",
+  "suite 2, 4, 5, 6, 4, 3 : 4 (nombre de lettres de un, deux, … sept)"
  ],
  "horaires": {
   "2026-10-31": [
@@ -519,6 +523,15 @@
    "story_a1": "20:29",
    "story_a2": "21:03",
    "note": "Mardi. Stock vide (021 ignorée) : 085 + 086 fabriquées. Minutes différentes de la veille (10:41/18:49). 085 : appel « enregistre » ; 086 : appel « envoie »."
+  },
+  "2026-12-09": {
+   "reel_087": "10:14",
+   "reel_088": "18:36",
+   "story_q1": "10:44",
+   "story_q2": "19:06",
+   "story_a1": "20:18",
+   "story_a2": "20:44",
+   "note": "Mercredi. Stock vide (021 ignorée) : 087 + 088 fabriquées. Minutes différentes de la veille (11:46/19:24). 087 : appel « enregistre » ; 088 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -773,6 +786,18 @@
    "accroche": "Elle gagne deux fois. Gagne-t-elle vraiment ?",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 62.3
+  },
+  "087": {
+   "type": "logique (fourmis qui se cognent, intuition piégée)",
+   "accroche": "Cent fourmis se cognent. Elles tombent quand ?",
+   "appel": "enregistre",
+   "duree_s": 57.5
+  },
+  "088": {
+   "type": "arithmétique (consommation d'essence, intuition piégée)",
+   "accroche": "Plus un ou plus trente ? Attention, piège !",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 58.9
   }
  }
 }
