@@ -1,5 +1,5 @@
 {
- "next_number": 89,
+ "next_number": 91,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -88,7 +88,9 @@
   "085": "verre (15 cm de haut, 7 cm de large) et ficelle autour du bord : la ficelle est plus longue que la hauteur (7 x pi = 22 cm)",
   "086": "paradoxe de Simpson aux paniers : Léa 8/10 puis 36/90, Marc 63/90 puis 3/10 : Léa meilleure chaque jour, Marc meilleur au total (66 % contre 44 %)",
   "087": "cent fourmis sur une règle d'un mètre (1 m/min, demi-tour à chaque choc) : règle vide en 1 minute au maximum (les chocs équivalent à des fourmis qui se traversent)",
-  "088": "illusion des km par litre : sur 100 km, passer de 4 à 5 km/L économise 5 L (25 → 20), passer de 20 à 50 km/L seulement 3 L (5 → 2)"
+  "088": "illusion des km par litre : sur 100 km, passer de 4 à 5 km/L économise 5 L (25 → 20), passer de 20 à 50 km/L seulement 3 L (5 → 2)",
+  "089": "même feuille A4 roulée en deux tubes (haut 21 cm de tour / large 29,7 cm de tour) : le tube large contient 41 % de plus (≈1,47 L contre ≈1,04 L)",
+  "090": "deux maternités (15 et 45 naissances par jour) : la petite a le plus de jours à plus de 60 % de garçons (≈55 jours par an contre ≈25)"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -176,7 +178,9 @@
   "compter les triangles (grand triangle, 2 traits depuis le sommet + 1 trait horizontal) : 12",
   "bouteille pleine 1000 g, à moitié 600 g : vide 200 g",
   "cube peint 3x3x3 coupé en 27 : 12 petits cubes ont 2 faces peintes",
-  "suite 2, 4, 5, 6, 4, 3 : 4 (nombre de lettres de un, deux, … sept)"
+  "suite 2, 4, 5, 6, 4, 3 : 4 (nombre de lettres de un, deux, … sept)",
+  "rectangles dans une grille 2 x 3 (carrés compris) : 18",
+  "ajouter un trait à 5+5+5=550 : 545+5=550"
  ],
  "horaires": {
   "2026-10-31": [
@@ -532,6 +536,15 @@
    "story_a1": "20:18",
    "story_a2": "20:44",
    "note": "Mercredi. Stock vide (021 ignorée) : 087 + 088 fabriquées. Minutes différentes de la veille (11:46/19:24). 087 : appel « enregistre » ; 088 : appel « envoie »."
+  },
+  "2026-12-10": {
+   "reel_089": "12:07",
+   "reel_090": "18:52",
+   "story_q1": "12:37",
+   "story_q2": "19:22",
+   "story_a1": "20:34",
+   "story_a2": "21:07",
+   "note": "Jeudi. Stock vide (021 ignorée) : 089 + 090 fabriquées. Minutes différentes de la veille (10:14/18:36). 089 : appel « enregistre » ; 090 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -798,6 +811,18 @@
    "accroche": "Plus un ou plus trente ? Attention, piège !",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 58.9
+  },
+  "089": {
+   "type": "géométrie (volume, intuition piégée)",
+   "accroche": "Même feuille, deux tubes : lequel gagne ?",
+   "appel": "enregistre",
+   "duree_s": 58.4
+  },
+  "090": {
+   "type": "probabilités (petit échantillon, intuition piégée)",
+   "accroche": "Trop de garçons ! Dans quel hôpital ?",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 62.5
   }
  }
 }
