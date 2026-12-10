@@ -1,5 +1,5 @@
 {
- "next_number": 91,
+ "next_number": 93,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -90,7 +90,9 @@
   "087": "cent fourmis sur une règle d'un mètre (1 m/min, demi-tour à chaque choc) : règle vide en 1 minute au maximum (les chocs équivalent à des fourmis qui se traversent)",
   "088": "illusion des km par litre : sur 100 km, passer de 4 à 5 km/L économise 5 L (25 → 20), passer de 20 à 50 km/L seulement 3 L (5 → 2)",
   "089": "même feuille A4 roulée en deux tubes (haut 21 cm de tour / large 29,7 cm de tour) : le tube large contient 41 % de plus (≈1,47 L contre ≈1,04 L)",
-  "090": "deux maternités (15 et 45 naissances par jour) : la petite a le plus de jours à plus de 60 % de garçons (≈55 jours par an contre ≈25)"
+  "090": "deux maternités (15 et 45 naissances par jour) : la petite a le plus de jours à plus de 60 % de garçons (≈55 jours par an contre ≈25)",
+  "091": "3 pilules identiques (2 A + 2 B pour 2 jours, une A et deux B mélangées en main) : ajouter la dernière A, couper les 4 pilules en deux, une moitié de chaque dans chaque tas",
+  "092": "araignée et mouche (Dudeney) : entrepôt 30x12x12 m, araignée à 1 m du plafond, mouche à 1 m du sol sur le mur opposé : plus court chemin sur les surfaces = 40 m (patron déplié, triangle 32x24), pas 42"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -180,7 +182,9 @@
   "cube peint 3x3x3 coupé en 27 : 12 petits cubes ont 2 faces peintes",
   "suite 2, 4, 5, 6, 4, 3 : 4 (nombre de lettres de un, deux, … sept)",
   "rectangles dans une grille 2 x 3 (carrés compris) : 18",
-  "ajouter un trait à 5+5+5=550 : 545+5=550"
+  "ajouter un trait à 5+5+5=550 : 545+5=550",
+  "places de parking 16, 06, 68, 88, ?, 98 lues à l'envers : 87",
+  "on coupe un seul coin d'un carré : il reste 5 coins"
  ],
  "horaires": {
   "2026-10-31": [
@@ -545,6 +549,15 @@
    "story_a1": "20:34",
    "story_a2": "21:07",
    "note": "Jeudi. Stock vide (021 ignorée) : 089 + 090 fabriquées. Minutes différentes de la veille (10:14/18:36). 089 : appel « enregistre » ; 090 : appel « envoie »."
+  },
+  "2026-12-11": {
+   "reel_091": "10:23",
+   "reel_092": "18:14",
+   "story_q1": "10:53",
+   "story_q2": "18:44",
+   "story_a1": "20:19",
+   "story_a2": "20:47",
+   "note": "Vendredi. Stock vide (021 ignorée) : 091 + 092 fabriquées. Minutes différentes de la veille (12:07/18:52). 091 : appel « enregistre » ; 092 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -823,6 +836,18 @@
    "accroche": "Trop de garçons ! Dans quel hôpital ?",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 62.5
+  },
+  "091": {
+   "type": "logique (partage de pilules identiques, intuition piégée)",
+   "accroche": "Trois pilules identiques. Une erreur, tout est perdu !",
+   "appel": "enregistre",
+   "duree_s": 65.2
+  },
+  "092": {
+   "type": "géométrie (plus court chemin sur un patron, intuition piégée)",
+   "accroche": "Quarante-deux mètres ? L'araignée fait mieux !",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 64.3
   }
  }
 }
