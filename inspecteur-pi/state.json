@@ -1,5 +1,5 @@
 {
- "next_number": 93,
+ "next_number": 95,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -92,7 +92,9 @@
   "089": "même feuille A4 roulée en deux tubes (haut 21 cm de tour / large 29,7 cm de tour) : le tube large contient 41 % de plus (≈1,47 L contre ≈1,04 L)",
   "090": "deux maternités (15 et 45 naissances par jour) : la petite a le plus de jours à plus de 60 % de garçons (≈55 jours par an contre ≈25)",
   "091": "3 pilules identiques (2 A + 2 B pour 2 jours, une A et deux B mélangées en main) : ajouter la dernière A, couper les 4 pilules en deux, une moitié de chaque dans chaque tas",
-  "092": "araignée et mouche (Dudeney) : entrepôt 30x12x12 m, araignée à 1 m du plafond, mouche à 1 m du sol sur le mur opposé : plus court chemin sur les surfaces = 40 m (patron déplié, triangle 32x24), pas 42"
+  "092": "araignée et mouche (Dudeney) : entrepôt 30x12x12 m, araignée à 1 m du plafond, mouche à 1 m du sol sur le mur opposé : plus court chemin sur les surfaces = 40 m (patron déplié, triangle 32x24), pas 42",
+  "093": "un milliard de secondes : 1 million de s = 11 jours et demi (1e6/86400), 1 milliard de s ≈ 31,7 ans (11 574 jours), mille milliards de s ≈ 31 700 ans",
+  "094": "tirage au sort de 10 papiers (un seul « libre ») : chaque place a 1 chance sur 10, premier ou dernier (9/10 x 1/9 = 1/10, 9/10 x 8/9 x 1/8 = 1/10 ; papiers mélangés d'avance)"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -184,7 +186,9 @@
   "rectangles dans une grille 2 x 3 (carrés compris) : 18",
   "ajouter un trait à 5+5+5=550 : 545+5=550",
   "places de parking 16, 06, 68, 88, ?, 98 lues à l'envers : 87",
-  "on coupe un seul coin d'un carré : il reste 5 coins"
+  "on coupe un seul coin d'un carré : il reste 5 coins",
+  "triangles dans une étoile à six branches (hexagramme) : 8 (6 petits + 2 grands)",
+  "avion qui s'écrase à la frontière : on n'enterre pas les survivants (nulle part)"
  ],
  "horaires": {
   "2026-10-31": [
@@ -558,6 +562,15 @@
    "story_a1": "20:19",
    "story_a2": "20:47",
    "note": "Vendredi. Stock vide (021 ignorée) : 091 + 092 fabriquées. Minutes différentes de la veille (12:07/18:52). 091 : appel « enregistre » ; 092 : appel « envoie »."
+  },
+  "2026-12-12": {
+   "reel_093": "11:38",
+   "reel_094": "19:21",
+   "story_q1": "12:08",
+   "story_q2": "19:51",
+   "story_a1": "20:24",
+   "story_a2": "20:53",
+   "note": "Samedi. Stock vide (021 ignorée) : 093 + 094 fabriquées. Minutes différentes de la veille (10:23/18:14). 093 : appel « enregistre » ; 094 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -848,6 +861,18 @@
    "accroche": "Quarante-deux mètres ? L'araignée fait mieux !",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 64.3
+  },
+  "093": {
+   "type": "arithmétique (ordres de grandeur, intuition piégée)",
+   "accroche": "Un milliard de secondes : combien d'années ?",
+   "appel": "enregistre",
+   "duree_s": 63.2
+  },
+  "094": {
+   "type": "probabilités (tirage sans remise, intuition piégée)",
+   "accroche": "Dernier à piocher : tu as déjà perdu ?",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 63.4
   }
  }
 }
