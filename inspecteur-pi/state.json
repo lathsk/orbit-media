@@ -1,5 +1,5 @@
 {
- "next_number": 95,
+ "next_number": 97,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -94,7 +94,9 @@
   "091": "3 pilules identiques (2 A + 2 B pour 2 jours, une A et deux B mélangées en main) : ajouter la dernière A, couper les 4 pilules en deux, une moitié de chaque dans chaque tas",
   "092": "araignée et mouche (Dudeney) : entrepôt 30x12x12 m, araignée à 1 m du plafond, mouche à 1 m du sol sur le mur opposé : plus court chemin sur les surfaces = 40 m (patron déplié, triangle 32x24), pas 42",
   "093": "un milliard de secondes : 1 million de s = 11 jours et demi (1e6/86400), 1 milliard de s ≈ 31,7 ans (11 574 jours), mille milliards de s ≈ 31 700 ans",
-  "094": "tirage au sort de 10 papiers (un seul « libre ») : chaque place a 1 chance sur 10, premier ou dernier (9/10 x 1/9 = 1/10, 9/10 x 8/9 x 1/8 = 1/10 ; papiers mélangés d'avance)"
+  "094": "tirage au sort de 10 papiers (un seul « libre ») : chaque place a 1 chance sur 10, premier ou dernier (9/10 x 1/9 = 1/10, 9/10 x 8/9 x 1/8 = 1/10 ; papiers mélangés d'avance)",
+  "095": "miroir : taille minimale d'un miroir plan pour se voir en entier = la moitié de sa taille (1,80 m → 90 cm), bien placé ; reculer ne change rien (réflexion : point à mi-hauteur entre pieds et yeux)",
+  "096": "course avec handicap : au 100 m Léa bat Marc de 10 m ; revanche avec départ 10 m derrière (110 m contre 100 m) : Léa gagne encore, de 1 m"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -188,7 +190,9 @@
   "places de parking 16, 06, 68, 88, ?, 98 lues à l'envers : 87",
   "on coupe un seul coin d'un carré : il reste 5 coins",
   "triangles dans une étoile à six branches (hexagramme) : 8 (6 petits + 2 grands)",
-  "avion qui s'écrase à la frontière : on n'enterre pas les survivants (nulle part)"
+  "avion qui s'écrase à la frontière : on n'enterre pas les survivants (nulle part)",
+  "10 mains : combien de doigts ? 50 (pas 100)",
+  "planter 10 arbres en 5 rangées de 4 : une étoile à cinq branches (pentagramme)"
  ],
  "horaires": {
   "2026-10-31": [
@@ -571,6 +575,15 @@
    "story_a1": "20:24",
    "story_a2": "20:53",
    "note": "Samedi. Stock vide (021 ignorée) : 093 + 094 fabriquées. Minutes différentes de la veille (10:23/18:14). 093 : appel « enregistre » ; 094 : appel « envoie »."
+  },
+  "2026-12-13": {
+   "reel_095": "10:33",
+   "reel_096": "18:42",
+   "story_q1": "11:03",
+   "story_q2": "19:12",
+   "story_a1": "20:16",
+   "story_a2": "20:49",
+   "note": "Dimanche. Stock vide (021 ignorée) : 095 + 096 fabriquées. Minutes différentes de la veille (11:38/19:21). 095 : appel « enregistre » ; 096 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -873,6 +886,18 @@
    "accroche": "Dernier à piocher : tu as déjà perdu ?",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 63.4
+  },
+  "095": {
+   "type": "géométrie / optique (miroir, intuition piégée)",
+   "accroche": "Recule : verras-tu enfin tes pieds ?",
+   "appel": "enregistre",
+   "duree_s": 66.3
+  },
+  "096": {
+   "type": "arithmétique / vitesses (course avec handicap, intuition piégée)",
+   "accroche": "Égalité assurée ? Tu vas perdre ton pari !",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 65.0
   }
  }
 }
