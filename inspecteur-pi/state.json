@@ -1,5 +1,5 @@
 {
- "next_number": 99,
+ "next_number": 101,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -98,7 +98,9 @@
   "095": "miroir : taille minimale d'un miroir plan pour se voir en entier = la moitié de sa taille (1,80 m → 90 cm), bien placé ; reculer ne change rien (réflexion : point à mi-hauteur entre pieds et yeux)",
   "096": "course avec handicap : au 100 m Léa bat Marc de 10 m ; revanche avec départ 10 m derrière (110 m contre 100 m) : Léa gagne encore, de 1 m",
   "097": "ballon d'hélium dans une voiture qui freine (vitres fermées) : il part vers l'arrière (l'air se tasse à l'avant, poussée d'Archimède vers l'arrière)",
-  "098": "verre conique rempli à mi-hauteur : seulement 1/8 du volume ((1/2)^3) ; la moitié du volume est à ≈ 79 % de la hauteur (≈ 4/5)"
+  "098": "verre conique rempli à mi-hauteur : seulement 1/8 du volume ((1/2)^3) ; la moitié du volume est à ≈ 79 % de la hauteur (≈ 4/5)",
+  "099": "ascenseur unique (0 à 9e étage), attente au 1er : proba que l'ascenseur passe d'abord en descendant = 8/9 (≈89 %) (paradoxe de Gamow-Stern)",
+  "100": "paradoxe de Braess (4000 voitures, N/100 et 45 min) : un raccourci instantané fait passer le trajet de 65 à 80 min"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -196,7 +198,9 @@
   "10 mains : combien de doigts ? 50 (pas 100)",
   "planter 10 arbres en 5 rangées de 4 : une étoile à cinq branches (pentagramme)",
   "plein de trous mais garde l'eau : une éponge",
-  "suite 1, 8, 27, 64 : 125 (les cubes)"
+  "suite 1, 8, 27, 64 : 125 (les cubes)",
+  "7 bougies allumées, on en souffle 3 : à la fin il reste 3 bougies",
+  "suite 1, 2, 6, 24 : 120 (x2, x3, x4, x5)"
  ],
  "horaires": {
   "2026-10-31": [
@@ -597,6 +601,15 @@
    "story_a1": "20:23",
    "story_a2": "20:54",
    "note": "Lundi. Stock vide (021 ignorée) : 097 + 098 fabriquées. Minutes différentes de la veille (10:33/18:42). 097 : appel « enregistre » ; 098 : appel « envoie »."
+  },
+  "2026-12-15": {
+   "reel_099": "10:21",
+   "reel_100": "18:12",
+   "story_q1": "10:51",
+   "story_q2": "18:42",
+   "story_a1": "20:11",
+   "story_a2": "20:38",
+   "note": "Mardi. Stock vide (021 ignorée) : 099 + 100 fabriquées. Minutes différentes de la veille (12:14/18:57). 099 : appel « enregistre » ; 100 : appel « envoie ». 100e épisode."
   }
  },
  "boost_tracking": {
@@ -923,6 +936,18 @@
    "accroche": "Ce verre est-il vraiment à moitié plein ?",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 58.5
+  },
+  "099": {
+   "type": "probabilités (temps d'attente, intuition piégée)",
+   "accroche": "Encore un ascenseur dans le mauvais sens ?",
+   "appel": "enregistre",
+   "duree_s": 62.3
+  },
+  "100": {
+   "type": "logique / théorie des jeux (réseau routier, intuition piégée)",
+   "accroche": "Une route de plus, et tout ralentit !",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 68.8
   }
  }
 }
