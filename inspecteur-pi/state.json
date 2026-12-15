@@ -1,5 +1,5 @@
 {
- "next_number": 101,
+ "next_number": 103,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -100,7 +100,9 @@
   "097": "ballon d'hélium dans une voiture qui freine (vitres fermées) : il part vers l'arrière (l'air se tasse à l'avant, poussée d'Archimède vers l'arrière)",
   "098": "verre conique rempli à mi-hauteur : seulement 1/8 du volume ((1/2)^3) ; la moitié du volume est à ≈ 79 % de la hauteur (≈ 4/5)",
   "099": "ascenseur unique (0 à 9e étage), attente au 1er : proba que l'ascenseur passe d'abord en descendant = 8/9 (≈89 %) (paradoxe de Gamow-Stern)",
-  "100": "paradoxe de Braess (4000 voitures, N/100 et 45 min) : un raccourci instantané fait passer le trajet de 65 à 80 min"
+  "100": "paradoxe de Braess (4000 voitures, N/100 et 45 min) : un raccourci instantané fait passer le trajet de 65 à 80 min",
+  "101": "deux horloges (arrêtée vs qui retarde d'1 min/jour) : l'arrêtée est juste 2 fois par jour (cadran 12 h), l'autre une fois tous les 720 jours (720 min = 12 h), presque 2 ans (Lewis Carroll)",
+  "102": "bâton d'un mètre cassé en 2 endroits au hasard : proba de former un triangle = 1/4 (aucun morceau > 50 cm ; deux petits triangles = 1/4 du carré des cassures)"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -200,7 +202,9 @@
   "plein de trous mais garde l'eau : une éponge",
   "suite 1, 8, 27, 64 : 125 (les cubes)",
   "7 bougies allumées, on en souffle 3 : à la fin il reste 3 bougies",
-  "suite 1, 2, 6, 24 : 120 (x2, x3, x4, x5)"
+  "suite 1, 2, 6, 24 : 120 (x2, x3, x4, x5)",
+  "nombre de diagonales d'un hexagone : 9 (6 x 3 / 2)",
+  "deux dés : la somme la plus fréquente est 7 (6 cas sur 36)"
  ],
  "horaires": {
   "2026-10-31": [
@@ -610,6 +614,15 @@
    "story_a1": "20:11",
    "story_a2": "20:38",
    "note": "Mardi. Stock vide (021 ignorée) : 099 + 100 fabriquées. Minutes différentes de la veille (12:14/18:57). 099 : appel « enregistre » ; 100 : appel « envoie ». 100e épisode."
+  },
+  "2026-12-16": {
+   "reel_101": "11:38",
+   "reel_102": "18:46",
+   "story_q1": "12:08",
+   "story_q2": "19:16",
+   "story_a1": "20:07",
+   "story_a2": "20:41",
+   "note": "Mercredi. Stock vide (021 ignorée) : 101 + 102 fabriquées. Minutes différentes de la veille (10:21/18:12). 101 : appel « enregistre » ; 102 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -948,6 +961,18 @@
    "accroche": "Une route de plus, et tout ralentit !",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 68.8
+  },
+  "101": {
+   "type": "arithmétique / logique (intuition piégée, horloges)",
+   "accroche": "Quelle horloge est la plus juste ?",
+   "appel": "enregistre",
+   "duree_s": 58.0
+  },
+  "102": {
+   "type": "probabilités / géométrie (intuition piégée, bâton brisé)",
+   "accroche": "Un bâton cassé, un triangle ?",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 56.0
   }
  }
 }
