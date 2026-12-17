@@ -1,5 +1,5 @@
 {
- "next_number": 105,
+ "next_number": 107,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -104,7 +104,9 @@
   "101": "deux horloges (arrêtée vs qui retarde d'1 min/jour) : l'arrêtée est juste 2 fois par jour (cadran 12 h), l'autre une fois tous les 720 jours (720 min = 12 h), presque 2 ans (Lewis Carroll)",
   "102": "bâton d'un mètre cassé en 2 endroits au hasard : proba de former un triangle = 1/4 (aucun morceau > 50 cm ; deux petits triangles = 1/4 du carré des cassures)",
   "103": "roue de train : le rebord sous le rail recule par rapport au sol alors que le train avance (point de contact immobile, boucles en arrière)",
-  "104": "quatre sacs en ligne 5, 10, 2, 1, on prend à un bout chacun son tour : le 1er prend le sac de 1 et obtient 11 contre 7 (stratégie des places alternées, nombre pair de sacs)"
+  "104": "quatre sacs en ligne 5, 10, 2, 1, on prend à un bout chacun son tour : le 1er prend le sac de 1 et obtient 11 contre 7 (stratégie des places alternées, nombre pair de sacs)",
+  "105": "ruban de Möbius (demi-tour, collé, coupé au milieu) : une seule boucle deux fois plus longue, pas deux boucles",
+  "106": "augmentations : 20 000 €/an +1000 €/an contre 10 000 €/semestre +250 €/semestre : la seconde rapporte 250 € de plus chaque année"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -208,7 +210,9 @@
   "nombre de diagonales d'un hexagone : 9 (6 x 3 / 2)",
   "deux dés : la somme la plus fréquente est 7 (6 cas sur 36)",
   "bûche coupée en 10 morceaux, 1 coupe par minute : 9 minutes",
-  "suite 100, 95, 85, 70, 50 : 25 (on enlève 5, 10, 15, 20, 25)"
+  "suite 100, 95, 85, 70, 50 : 25 (on enlève 5, 10, 15, 20, 25)",
+  "6 allumettes, former 4 triangles égaux : un tétraèdre (pyramide)",
+  "plus petit nombre divisible par 1, 2, 3, 4, 5 et 6 : 60"
  ],
  "horaires": {
   "2026-10-31": [
@@ -636,6 +640,15 @@
    "story_a1": "20:14",
    "story_a2": "20:43",
    "note": "Jeudi. Stock vide (021 ignorée) : 103 + 104 fabriquées. Minutes différentes de la veille (11:38/18:46). 103 : appel « enregistre » ; 104 : appel « envoie »."
+  },
+  "2026-12-18": {
+   "reel_105": "11:34",
+   "reel_106": "18:51",
+   "story_q1": "12:04",
+   "story_q2": "19:21",
+   "story_a1": "20:12",
+   "story_a2": "20:46",
+   "note": "Vendredi. Stock vide (021 ignorée) : 105 + 106 fabriquées. Minutes différentes de la veille (10:17/18:23). 105 : appel « enregistre » ; 106 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -998,6 +1011,18 @@
    "accroche": "Cinq pièces d'or, ou une seule ?",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 59.6
+  },
+  "105": {
+   "type": "topologie / géométrie (ruban de Möbius, intuition piégée)",
+   "accroche": "Coupe ce ruban : combien de morceaux ?",
+   "appel": "enregistre",
+   "duree_s": 59.0
+  },
+  "106": {
+   "type": "arithmétique (augmentations de salaire, intuition piégée)",
+   "accroche": "Mille euros d'augmentation, ou deux cent cinquante ?",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 64.5
   }
  }
 }
