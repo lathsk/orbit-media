@@ -1,5 +1,5 @@
 {
- "next_number": 107,
+ "next_number": 109,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -106,7 +106,9 @@
   "103": "roue de train : le rebord sous le rail recule par rapport au sol alors que le train avance (point de contact immobile, boucles en arrière)",
   "104": "quatre sacs en ligne 5, 10, 2, 1, on prend à un bout chacun son tour : le 1er prend le sac de 1 et obtient 11 contre 7 (stratégie des places alternées, nombre pair de sacs)",
   "105": "ruban de Möbius (demi-tour, collé, coupé au milieu) : une seule boucle deux fois plus longue, pas deux boucles",
-  "106": "augmentations : 20 000 €/an +1000 €/an contre 10 000 €/semestre +250 €/semestre : la seconde rapporte 250 € de plus chaque année"
+  "106": "augmentations : 20 000 €/an +1000 €/an contre 10 000 €/semestre +250 €/semestre : la seconde rapporte 250 € de plus chaque année",
+  "107": "anneau métallique chauffé : le trou grandit (dilatation uniforme, comme une photo agrandie ; couvercle de bocal sous l'eau chaude)",
+  "108": "aiguille de Buffon : aiguille de 5 cm sur parquet à lattes de 5 cm, proba de toucher une ligne = 2/π ≈ 64 % (presque 2 chances sur 3)"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -212,7 +214,9 @@
   "bûche coupée en 10 morceaux, 1 coupe par minute : 9 minutes",
   "suite 100, 95, 85, 70, 50 : 25 (on enlève 5, 10, 15, 20, 25)",
   "6 allumettes, former 4 triangles égaux : un tétraèdre (pyramide)",
-  "plus petit nombre divisible par 1, 2, 3, 4, 5 et 6 : 60"
+  "plus petit nombre divisible par 1, 2, 3, 4, 5 et 6 : 60",
+  "une lettre : 1 fois dans minute, 2 fois dans moment, 0 dans heure : la lettre M",
+  "quel nombre multiplié par le suivant donne 56 : 7 (7 x 8)"
  ],
  "horaires": {
   "2026-10-31": [
@@ -649,6 +653,15 @@
    "story_a1": "20:12",
    "story_a2": "20:46",
    "note": "Vendredi. Stock vide (021 ignorée) : 105 + 106 fabriquées. Minutes différentes de la veille (10:17/18:23). 105 : appel « enregistre » ; 106 : appel « envoie »."
+  },
+  "2026-12-19": {
+   "reel_107": "10:53",
+   "reel_108": "19:12",
+   "story_q1": "11:23",
+   "story_q2": "19:42",
+   "story_a1": "20:08",
+   "story_a2": "20:41",
+   "note": "Samedi. Stock vide (021 ignorée) : 107 + 108 fabriquées. Minutes différentes de la veille (11:34/18:51). 107 : appel « enregistre » ; 108 : appel « envoie ». Épisode 108 initialement prévu sur le tournoi (75 joueurs) remplacé car déjà utilisé en story (100 joueurs)."
   }
  },
  "boost_tracking": {
@@ -1023,6 +1036,18 @@
    "accroche": "Mille euros d'augmentation, ou deux cent cinquante ?",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 64.5
+  },
+  "107": {
+   "type": "physique (dilatation d'un anneau, intuition piégée)",
+   "accroche": "Tu chauffes cet anneau : le trou rétrécit ?",
+   "appel": "enregistre",
+   "duree_s": 62.2
+  },
+  "108": {
+   "type": "probabilités / géométrie (aiguille de Buffon, π)",
+   "accroche": "Cette aiguille touche-t-elle une ligne ?",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 59.1
   }
  }
 }
