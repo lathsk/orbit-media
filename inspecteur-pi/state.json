@@ -1,5 +1,5 @@
 {
- "next_number": 111,
+ "next_number": 113,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -110,7 +110,9 @@
   "107": "anneau métallique chauffé : le trou grandit (dilatation uniforme, comme une photo agrandie ; couvercle de bocal sous l'eau chaude)",
   "108": "aiguille de Buffon : aiguille de 5 cm sur parquet à lattes de 5 cm, proba de toucher une ligne = 2/π ≈ 64 % (presque 2 chances sur 3)",
   "109": "escalier de 10 marches, 1 ou 2 marches par pas : 89 façons (suite de Fibonacci : 1, 2, 3, 5, 8, 13, 21, 34, 55, 89)",
-  "110": "cube du prince Rupert : un cube peut traverser un trou percé dans un cube identique (ombre hexagonale en visant la grande diagonale, carré de côté 1,035 > 1 ; max 3√2/4 ≈ 1,06, soit +6 %)"
+  "110": "cube du prince Rupert : un cube peut traverser un trou percé dans un cube identique (ombre hexagonale en visant la grande diagonale, carré de côté 1,035 > 1 ; max 3√2/4 ≈ 1,06, soit +6 %)",
+  "111": "pari pile +50 % / face -40 % (100 € remis en jeu 100 fois) : chaque paire pile-face fait 1,5 x 0,6 = 0,9 (-10 %) ; ~86 joueurs sur 100 (86,4 % exact) finissent sous leur mise malgré une moyenne qui monte (+5 %/lancer, tirée par quelques chanceux)",
+  "112": "bille sur piste droite ou courbe (même départ, même arrivée) : la courbe (cycloïde, brachistochrone) gagne, ~16 % de temps en moins (1,00 s contre 1,19 s pour r = 1 m, arrivée à (πr, 2r)) ; le plus court n'est pas le plus rapide"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -220,7 +222,9 @@
   "une lettre : 1 fois dans minute, 2 fois dans moment, 0 dans heure : la lettre M",
   "quel nombre multiplié par le suivant donne 56 : 7 (7 x 8)",
   "suite 2, 6, 14, 30 : 62 (x2 puis +2)",
-  "carré et ses 2 diagonales : 8 triangles (4 petits + 4 grands)"
+  "carré et ses 2 diagonales : 8 triangles (4 petits + 4 grands)",
+  "nombre à 2 chiffres égal à 3 fois la somme de ses chiffres : 27",
+  "5 points alignés, nombre de segments : 10 (4+3+2+1)"
  ],
  "horaires": {
   "2026-10-31": [
@@ -675,6 +679,15 @@
    "story_a1": "20:11",
    "story_a2": "20:44",
    "note": "Dimanche. Stock vide (021 ignorée) : 109 + 110 fabriquées. Minutes différentes de la veille (10:53/19:12). 109 : appel « enregistre » ; 110 : appel « envoie ». Épisode 109 initialement prévu sur les zéros de 100! remplacé car déjà utilisé en story ; hook 109 raccourci à ≤ 8 mots."
+  },
+  "2026-12-21": {
+   "reel_111": "11:42",
+   "reel_112": "19:26",
+   "story_q1": "12:12",
+   "story_q2": "19:56",
+   "story_a1": "20:23",
+   "story_a2": "20:52",
+   "note": "Lundi. Stock vide (021 ignorée) : 111 + 112 fabriquées. Minutes différentes de la veille (10:18/18:47). 111 : appel « enregistre » ; 112 : appel « envoie ». Épisode 111 : voix refaite (87 -> 86 joueurs sur 100, valeur exacte 86,4 %)."
   }
  },
  "boost_tracking": {
@@ -1073,6 +1086,18 @@
    "accroche": "Un cube traverse un cube identique : possible ?",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 65.83
+  },
+  "111": {
+   "type": "probabilités / finance (pari +50 % -40 %, moyenne contre cas typique, intuition piégée)",
+   "accroche": "Ce pari te rend riche, ou pas ?",
+   "appel": "enregistre",
+   "duree_s": 64.08
+  },
+  "112": {
+   "type": "mécanique / géométrie (brachistochrone, intuition piégée)",
+   "accroche": "Droite ou courbe : laquelle gagne la course ?",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 57.88
   }
  }
 }
