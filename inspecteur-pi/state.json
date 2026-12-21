@@ -1,5 +1,5 @@
 {
- "next_number": 113,
+ "next_number": 115,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -112,7 +112,9 @@
   "109": "escalier de 10 marches, 1 ou 2 marches par pas : 89 façons (suite de Fibonacci : 1, 2, 3, 5, 8, 13, 21, 34, 55, 89)",
   "110": "cube du prince Rupert : un cube peut traverser un trou percé dans un cube identique (ombre hexagonale en visant la grande diagonale, carré de côté 1,035 > 1 ; max 3√2/4 ≈ 1,06, soit +6 %)",
   "111": "pari pile +50 % / face -40 % (100 € remis en jeu 100 fois) : chaque paire pile-face fait 1,5 x 0,6 = 0,9 (-10 %) ; ~86 joueurs sur 100 (86,4 % exact) finissent sous leur mise malgré une moyenne qui monte (+5 %/lancer, tirée par quelques chanceux)",
-  "112": "bille sur piste droite ou courbe (même départ, même arrivée) : la courbe (cycloïde, brachistochrone) gagne, ~16 % de temps en moins (1,00 s contre 1,19 s pour r = 1 m, arrivée à (πr, 2r)) ; le plus court n'est pas le plus rapide"
+  "112": "bille sur piste droite ou courbe (même départ, même arrivée) : la courbe (cycloïde, brachistochrone) gagne, ~16 % de temps en moins (1,00 s contre 1,19 s pour r = 1 m, arrivée à (πr, 2r)) ; le plus court n'est pas le plus rapide",
+  "113": "fourmi sur une corde élastique (1 km, +1 km par seconde, fourmi à 1 cm/s) : elle arrive (série harmonique, la part parcourue ne rétrécit pas) ; il faut ≈ e^100000 secondes, nombre à plus de 43 000 chiffres",
+  "114": "suite de Syracuse (Collatz) en partant de 27 : pair ÷2, impair x3+1 : 111 étapes, sommet 9232 (plus de 300 fois 27) avant de retomber à 1 ; conjecture vérifiée par ordinateur sur plus d'un milliard de milliards de nombres, jamais prouvée"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -224,7 +226,9 @@
   "suite 2, 6, 14, 30 : 62 (x2 puis +2)",
   "carré et ses 2 diagonales : 8 triangles (4 petits + 4 grands)",
   "nombre à 2 chiffres égal à 3 fois la somme de ses chiffres : 27",
-  "5 points alignés, nombre de segments : 10 (4+3+2+1)"
+  "5 points alignés, nombre de segments : 10 (4+3+2+1)",
+  "une main, 5 doigts levés ou baissés : on compte jusqu'à 31 (binaire 1+2+4+8+16, 32 combinaisons)",
+  "bidons de 5 L et 3 L : mesurer 4 L en 5 étapes (remplir 5, verser dans 3 → reste 2, vider 3 et y verser 2, remplir 5, compléter le 3 : il reste 4 L)"
  ],
  "horaires": {
   "2026-10-31": [
@@ -688,6 +692,15 @@
    "story_a1": "20:23",
    "story_a2": "20:52",
    "note": "Lundi. Stock vide (021 ignorée) : 111 + 112 fabriquées. Minutes différentes de la veille (10:18/18:47). 111 : appel « enregistre » ; 112 : appel « envoie ». Épisode 111 : voix refaite (87 -> 86 joueurs sur 100, valeur exacte 86,4 %)."
+  },
+  "2026-12-22": {
+   "reel_113": "10:37",
+   "reel_114": "18:21",
+   "story_q1": "11:07",
+   "story_q2": "18:51",
+   "story_a1": "20:09",
+   "story_a2": "20:40",
+   "note": "Mardi. Stock vide (021 ignorée) : 113 + 114 fabriquées. Minutes différentes de la veille (11:42/19:26). 113 : appel « enregistre » ; 114 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -1098,6 +1111,18 @@
    "accroche": "Droite ou courbe : laquelle gagne la course ?",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 57.88
+  },
+  "113": {
+   "type": "analyse / séries (fourmi sur corde élastique, intuition piégée)",
+   "accroche": "Cette fourmi atteindra-t-elle le bout ?",
+   "appel": "enregistre",
+   "duree_s": 63.42
+  },
+  "114": {
+   "type": "arithmétique / suites (Syracuse, 27 : 111 étapes, intuition piégée)",
+   "accroche": "Ce calcul simple résiste à tous les mathématiciens.",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 60.78
   }
  }
 }
