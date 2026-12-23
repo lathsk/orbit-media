@@ -1,5 +1,5 @@
 {
- "next_number": 117,
+ "next_number": 119,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -116,7 +116,9 @@
   "113": "fourmi sur une corde élastique (1 km, +1 km par seconde, fourmi à 1 cm/s) : elle arrive (série harmonique, la part parcourue ne rétrécit pas) ; il faut ≈ e^100000 secondes, nombre à plus de 43 000 chiffres",
   "114": "suite de Syracuse (Collatz) en partant de 27 : pair ÷2, impair x3+1 : 111 étapes, sommet 9232 (plus de 300 fois 27) avant de retomber à 1 ; conjecture vérifiée par ordinateur sur plus d'un milliard de milliards de nombres, jamais prouvée",
   "115": "deux carrés identiques, un coin du second planté au centre du premier qui tourne autour : l'aire commune ne change jamais, toujours 1/4 d'un carré (4 parts égales par rotation d'un quart de tour ; ce qu'il perd d'un côté, il le gagne de l'autre)",
-  "116": "six invités, chaque paire se connaît ou non : il y a toujours un trio d'amis mutuels ou d'inconnus mutuels (R(3,3)=6 ; preuve par une personne, 5 autres, au moins 3 du même côté) ; avec 5 invités ça peut échouer (pentagone)"
+  "116": "six invités, chaque paire se connaît ou non : il y a toujours un trio d'amis mutuels ou d'inconnus mutuels (R(3,3)=6 ; preuve par une personne, 5 autres, au moins 3 du même côté) ; avec 5 invités ça peut échouer (pentagone)",
+  "117": "deux croissants (lunules d'Hippocrate) : triangle rectangle 6-8-10, demi-cercles sur les trois côtés : aire des deux croissants = aire du triangle = 24 cm² (Pythagore, sans pi)",
+  "118": "quatre entiers consécutifs : produit + 1 = carré parfait (7×8×9×10+1 = 5041 = 71² ; 70×72 = 71²-1)"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -232,7 +234,9 @@
   "une main, 5 doigts levés ou baissés : on compte jusqu'à 31 (binaire 1+2+4+8+16, 32 combinaisons)",
   "bidons de 5 L et 3 L : mesurer 4 L en 5 étapes (remplir 5, verser dans 3 → reste 2, vider 3 et y verser 2, remplir 5, compléter le 3 : il reste 4 L)",
   "suite 1, 4, 27, 256 : 3125 (n puissance n : 5^5)",
-  "as ou coeur dans un jeu de 52 cartes : 16 cartes (4 + 13 - 1)"
+  "as ou coeur dans un jeu de 52 cartes : 16 cartes (4 + 13 - 1)",
+  "âge : papa 33 ans, fils 3 ans, dans 12 ans (45 = 3 x 15)",
+  "10 bêtes, araignées (8 pattes) et cafards (6 pattes), 68 pattes : 4 araignées"
  ],
  "horaires": {
   "2026-10-31": [
@@ -714,6 +718,15 @@
    "story_a1": "20:17",
    "story_a2": "20:46",
    "note": "Mercredi. Stock vide (021 ignorée) : 115 + 116 fabriquées. Minutes différentes de la veille (10:37/18:21). 115 : appel « enregistre » ; 116 : appel « envoie »."
+  },
+  "2026-12-24": {
+   "reel_117": "10:52",
+   "reel_118": "18:17",
+   "story_q1": "11:22",
+   "story_q2": "18:47",
+   "story_a1": "20:11",
+   "story_a2": "20:38",
+   "note": "Jeudi (veille de Noël). Stock vide (021 ignorée) : 117 + 118 fabriquées. Minutes différentes de la veille. 117 : appel « enregistre » ; 118 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -1148,6 +1161,18 @@
    "accroche": "Six invités. Un trio se forme forcément ?",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 58.75
+  },
+  "117": {
+   "type": "géométrie (lunules d'Hippocrate, aire sans pi, intuition piégée)",
+   "accroche": "Calcule l'aire de ces deux croissants courbes.",
+   "appel": "enregistre",
+   "duree_s": 56.42
+  },
+  "118": {
+   "type": "arithmétique / algèbre (quatre entiers consécutifs +1 = carré parfait)",
+   "accroche": "Quatre nombres de suite. Résultat toujours parfait.",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 62.46
   }
  }
 }
