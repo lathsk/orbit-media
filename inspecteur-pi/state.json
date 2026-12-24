@@ -1,5 +1,5 @@
 {
- "next_number": 119,
+ "next_number": 121,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -118,7 +118,9 @@
   "115": "deux carrés identiques, un coin du second planté au centre du premier qui tourne autour : l'aire commune ne change jamais, toujours 1/4 d'un carré (4 parts égales par rotation d'un quart de tour ; ce qu'il perd d'un côté, il le gagne de l'autre)",
   "116": "six invités, chaque paire se connaît ou non : il y a toujours un trio d'amis mutuels ou d'inconnus mutuels (R(3,3)=6 ; preuve par une personne, 5 autres, au moins 3 du même côté) ; avec 5 invités ça peut échouer (pentagone)",
   "117": "deux croissants (lunules d'Hippocrate) : triangle rectangle 6-8-10, demi-cercles sur les trois côtés : aire des deux croissants = aire du triangle = 24 cm² (Pythagore, sans pi)",
-  "118": "quatre entiers consécutifs : produit + 1 = carré parfait (7×8×9×10+1 = 5041 = 71² ; 70×72 = 71²-1)"
+  "118": "quatre entiers consécutifs : produit + 1 = carré parfait (7×8×9×10+1 = 5041 = 71² ; 70×72 = 71²-1)",
+  "119": "dé lancé jusqu'au premier 6, en ne gardant que les parties où tous les lancers sont pairs : nombre moyen de lancers = 1,5 (parties de 1, 2, 3 lancers : 1/6, 1/18, 1/54, ÷3 à chaque lancer, 2/3 durent un seul lancer)",
+  "120": "glaçon qui flotte dans un verre plein à ras bord : en fondant, le niveau ne bouge pas (il pousse son poids d'eau ; 30 g de glace = 30 g d'eau) ; banquise flottante ≈ rien, glace sur terre = la mer monte. (La tablette de chocolat 6x8 = 47 cassures était déjà une mini-story : remplacée.)"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -236,7 +238,9 @@
   "suite 1, 4, 27, 256 : 3125 (n puissance n : 5^5)",
   "as ou coeur dans un jeu de 52 cartes : 16 cartes (4 + 13 - 1)",
   "âge : papa 33 ans, fils 3 ans, dans 12 ans (45 = 3 x 15)",
-  "10 bêtes, araignées (8 pattes) et cafards (6 pattes), 68 pattes : 4 araignées"
+  "10 bêtes, araignées (8 pattes) et cafards (6 pattes), 68 pattes : 4 araignées",
+  "aiguilles d'une horloge : angle droit 44 fois en 24 h (22 par 12 h, 11 tours d'écart x 2)",
+  "trois tomes rangés dos vers soi, ver de la 1re page du T1 à la dernière du T3 : un seul tome traversé (le T2)"
  ],
  "horaires": {
   "2026-10-31": [
@@ -727,6 +731,15 @@
    "story_a1": "20:11",
    "story_a2": "20:38",
    "note": "Jeudi (veille de Noël). Stock vide (021 ignorée) : 117 + 118 fabriquées. Minutes différentes de la veille. 117 : appel « enregistre » ; 118 : appel « envoie »."
+  },
+  "2026-12-25": {
+   "reel_119": "11:36",
+   "reel_120": "19:08",
+   "story_q1": "12:06",
+   "story_q2": "19:38",
+   "story_a1": "20:14",
+   "story_a2": "20:47",
+   "note": "Vendredi (Noël). Stock vide (021 ignorée) : 119 + 120 fabriquées. Minutes différentes de la veille (10:52/18:17). 119 : appel « enregistre » ; 120 : appel « envoie ». 120 initialement prévue sur la tablette de chocolat, remplacée (déjà une mini-story)."
   }
  },
  "boost_tracking": {
@@ -1173,6 +1186,18 @@
    "accroche": "Quatre nombres de suite. Résultat toujours parfait.",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 62.46
+  },
+  "119": {
+   "type": "probabilités (espérance conditionnelle, dé jusqu'au premier 6 avec lancers pairs, intuition piégée)",
+   "accroche": "Cette réponse va te surprendre.",
+   "appel": "enregistre",
+   "duree_s": 61.08
+  },
+  "120": {
+   "type": "physique (Archimède, glaçon qui fond, intuition piégée)",
+   "accroche": "Ce glaçon fond. Le verre va-t-il déborder ?",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 58.96
   }
  }
 }
