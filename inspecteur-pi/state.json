@@ -1,5 +1,5 @@
 {
- "next_number": 121,
+ "next_number": 123,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -120,7 +120,9 @@
   "117": "deux croissants (lunules d'Hippocrate) : triangle rectangle 6-8-10, demi-cercles sur les trois côtés : aire des deux croissants = aire du triangle = 24 cm² (Pythagore, sans pi)",
   "118": "quatre entiers consécutifs : produit + 1 = carré parfait (7×8×9×10+1 = 5041 = 71² ; 70×72 = 71²-1)",
   "119": "dé lancé jusqu'au premier 6, en ne gardant que les parties où tous les lancers sont pairs : nombre moyen de lancers = 1,5 (parties de 1, 2, 3 lancers : 1/6, 1/18, 1/54, ÷3 à chaque lancer, 2/3 durent un seul lancer)",
-  "120": "glaçon qui flotte dans un verre plein à ras bord : en fondant, le niveau ne bouge pas (il pousse son poids d'eau ; 30 g de glace = 30 g d'eau) ; banquise flottante ≈ rien, glace sur terre = la mer monte. (La tablette de chocolat 6x8 = 47 cassures était déjà une mini-story : remplacée.)"
+  "120": "glaçon qui flotte dans un verre plein à ras bord : en fondant, le niveau ne bouge pas (il pousse son poids d'eau ; 30 g de glace = 30 g d'eau) ; banquise flottante ≈ rien, glace sur terre = la mer monte. (La tablette de chocolat 6x8 = 47 cassures était déjà une mini-story : remplacée.)",
+  "121": "gâteau rectangulaire troué (morceau rectangulaire mangé n'importe où) : un seul coup de couteau droit pour deux parts égales = la droite passant par les centres du gâteau et du trou (toute droite par le centre d'un rectangle le partage en deux moitiés égales ; moitié du gâteau moins moitié du trou de chaque côté)",
+  "122": "52 cartes mélangées : 52! ≈ 8,07 x 10^67 ordres possibles (nombre à 68 chiffres) contre ≈ 10^50 atomes sur Terre (51 chiffres) ; un mélange bien fait n'est presque certainement jamais sorti deux fois"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -240,7 +242,9 @@
   "âge : papa 33 ans, fils 3 ans, dans 12 ans (45 = 3 x 15)",
   "10 bêtes, araignées (8 pattes) et cafards (6 pattes), 68 pattes : 4 araignées",
   "aiguilles d'une horloge : angle droit 44 fois en 24 h (22 par 12 h, 11 tours d'écart x 2)",
-  "trois tomes rangés dos vers soi, ver de la 1re page du T1 à la dernière du T3 : un seul tome traversé (le T2)"
+  "trois tomes rangés dos vers soi, ver de la 1re page du T1 à la dernière du T3 : un seul tome traversé (le T2)",
+  "20 % de 50 plus 50 % de 20 : 20 (10 + 10, a % de b = b % de a)",
+  "deux trains Paris-Lyon qui se croisent : même distance de Paris (même endroit)"
  ],
  "horaires": {
   "2026-10-31": [
@@ -740,6 +744,15 @@
    "story_a1": "20:14",
    "story_a2": "20:47",
    "note": "Vendredi (Noël). Stock vide (021 ignorée) : 119 + 120 fabriquées. Minutes différentes de la veille (10:52/18:17). 119 : appel « enregistre » ; 120 : appel « envoie ». 120 initialement prévue sur la tablette de chocolat, remplacée (déjà une mini-story)."
+  },
+  "2026-12-26": {
+   "reel_121": "10:23",
+   "reel_122": "18:49",
+   "story_q1": "10:53",
+   "story_q2": "19:19",
+   "story_a1": "20:08",
+   "story_a2": "20:41",
+   "note": "Samedi. Stock vide (021 ignorée) : 121 + 122 fabriquées. Minutes différentes de la veille (11:36/19:08). 121 : appel « enregistre » ; 122 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -1198,6 +1211,18 @@
    "accroche": "Ce glaçon fond. Le verre va-t-il déborder ?",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 58.96
+  },
+  "121": {
+   "type": "géométrie / symétrie (gâteau troué, droite par les centres, intuition piégée)",
+   "accroche": "Gâteau troué : un seul coup, deux parts égales !",
+   "appel": "enregistre",
+   "duree_s": 58.67
+  },
+  "122": {
+   "type": "combinatoire (52 cartes, 52!, ordres de grandeur, intuition piégée)",
+   "accroche": "Ce mélange de cartes est unique au monde !",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 58.21
   }
  }
 }
