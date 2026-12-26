@@ -1,5 +1,5 @@
 {
- "next_number": 123,
+ "next_number": 125,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -122,7 +122,9 @@
   "119": "dé lancé jusqu'au premier 6, en ne gardant que les parties où tous les lancers sont pairs : nombre moyen de lancers = 1,5 (parties de 1, 2, 3 lancers : 1/6, 1/18, 1/54, ÷3 à chaque lancer, 2/3 durent un seul lancer)",
   "120": "glaçon qui flotte dans un verre plein à ras bord : en fondant, le niveau ne bouge pas (il pousse son poids d'eau ; 30 g de glace = 30 g d'eau) ; banquise flottante ≈ rien, glace sur terre = la mer monte. (La tablette de chocolat 6x8 = 47 cassures était déjà une mini-story : remplacée.)",
   "121": "gâteau rectangulaire troué (morceau rectangulaire mangé n'importe où) : un seul coup de couteau droit pour deux parts égales = la droite passant par les centres du gâteau et du trou (toute droite par le centre d'un rectangle le partage en deux moitiés égales ; moitié du gâteau moins moitié du trou de chaque côté)",
-  "122": "52 cartes mélangées : 52! ≈ 8,07 x 10^67 ordres possibles (nombre à 68 chiffres) contre ≈ 10^50 atomes sur Terre (51 chiffres) ; un mélange bien fait n'est presque certainement jamais sorti deux fois"
+  "122": "52 cartes mélangées : 52! ≈ 8,07 x 10^67 ordres possibles (nombre à 68 chiffres) contre ≈ 10^50 atomes sur Terre (51 chiffres) ; un mélange bien fait n'est presque certainement jamais sorti deux fois",
+  "123": "deux entiers au hasard : proba qu'ils soient premiers entre eux = 6/pi^2 ≈ 61 % (facteurs premiers : (1-1/4)(1-1/9)(1-1/25)... ; 8 et 9 aucun diviseur commun, 6 et 9 partagent 3)",
+  "124": "chasseur qui marche 1 km sud, 1 km est, 1 km nord et revient au départ : il est au pôle Nord, l'ours est blanc (l'est = tourner autour du pôle)"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -244,7 +246,9 @@
   "aiguilles d'une horloge : angle droit 44 fois en 24 h (22 par 12 h, 11 tours d'écart x 2)",
   "trois tomes rangés dos vers soi, ver de la 1re page du T1 à la dernière du T3 : un seul tome traversé (le T2)",
   "20 % de 50 plus 50 % de 20 : 20 (10 + 10, a % de b = b % de a)",
-  "deux trains Paris-Lyon qui se croisent : même distance de Paris (même endroit)"
+  "deux trains Paris-Lyon qui se croisent : même distance de Paris (même endroit)",
+  "pièce tombée 5 fois sur pile : 6e lancer = 1 chance sur 2 (pas de mémoire)",
+  "grand triangle partagé en 4 petits triangles (milieux des côtés) : 5 triangles (4 petits + 1 grand)"
  ],
  "horaires": {
   "2026-10-31": [
@@ -753,6 +757,15 @@
    "story_a1": "20:08",
    "story_a2": "20:41",
    "note": "Samedi. Stock vide (021 ignorée) : 121 + 122 fabriquées. Minutes différentes de la veille (11:36/19:08). 121 : appel « enregistre » ; 122 : appel « envoie »."
+  },
+  "2026-12-27": {
+   "reel_123": "11:07",
+   "reel_124": "18:26",
+   "story_q1": "11:37",
+   "story_q2": "18:56",
+   "story_a1": "20:12",
+   "story_a2": "20:43",
+   "note": "Dimanche. Stock vide (021 ignorée) : 123 + 124 fabriquées. Minutes différentes de la veille (10:23/18:49). 123 : appel « enregistre » ; 124 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -1223,6 +1236,18 @@
    "accroche": "Ce mélange de cartes est unique au monde !",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 58.21
+  },
+  "123": {
+   "type": "probabilités / théorie des nombres (premiers entre eux, 6/pi², intuition piégée)",
+   "accroche": "Deux nombres au hasard, et pi apparaît !",
+   "appel": "enregistre",
+   "duree_s": 62.71
+  },
+  "124": {
+   "type": "géographie / logique spatiale (pôle Nord, ours blanc, intuition piégée)",
+   "accroche": "Un chasseur croise un ours. De quelle couleur ?",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 55.83
   }
  }
 }
