@@ -1,5 +1,5 @@
 {
- "next_number": 125,
+ "next_number": 127,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -124,7 +124,9 @@
   "121": "gâteau rectangulaire troué (morceau rectangulaire mangé n'importe où) : un seul coup de couteau droit pour deux parts égales = la droite passant par les centres du gâteau et du trou (toute droite par le centre d'un rectangle le partage en deux moitiés égales ; moitié du gâteau moins moitié du trou de chaque côté)",
   "122": "52 cartes mélangées : 52! ≈ 8,07 x 10^67 ordres possibles (nombre à 68 chiffres) contre ≈ 10^50 atomes sur Terre (51 chiffres) ; un mélange bien fait n'est presque certainement jamais sorti deux fois",
   "123": "deux entiers au hasard : proba qu'ils soient premiers entre eux = 6/pi^2 ≈ 61 % (facteurs premiers : (1-1/4)(1-1/9)(1-1/25)... ; 8 et 9 aucun diviseur commun, 6 et 9 partagent 3)",
-  "124": "chasseur qui marche 1 km sud, 1 km est, 1 km nord et revient au départ : il est au pôle Nord, l'ours est blanc (l'est = tourner autour du pôle)"
+  "124": "chasseur qui marche 1 km sud, 1 km est, 1 km nord et revient au départ : il est au pôle Nord, l'ours est blanc (l'est = tourner autour du pôle)",
+  "125": "jeu de la table ronde (pièces identiques posées à tour de rôle, sans contact ni débord) : le premier joueur gagne en posant sa pièce au centre puis en jouant la symétrique de chaque coup adverse (par rapport au centre) ; la place symétrique est toujours libre car le centre est occupé",
+  "126": "paradoxe du bus (inspection) : bus avec écarts alternés de 2 et 18 minutes (10 en moyenne), arrivée au hasard : attente moyenne = 0,9 x 9 + 0,1 x 1 = 8,2 min (pas 5) ; plus les bus sont irréguliers, plus on attend"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -248,7 +250,9 @@
   "20 % de 50 plus 50 % de 20 : 20 (10 + 10, a % de b = b % de a)",
   "deux trains Paris-Lyon qui se croisent : même distance de Paris (même endroit)",
   "pièce tombée 5 fois sur pile : 6e lancer = 1 chance sur 2 (pas de mémoire)",
-  "grand triangle partagé en 4 petits triangles (milieux des côtés) : 5 triangles (4 petits + 1 grand)"
+  "grand triangle partagé en 4 petits triangles (milieux des côtés) : 5 triangles (4 petits + 1 grand)",
+  "aire d'un rectangle dont longueur et largeur sont doublées : x 4 (pas x 2)",
+  "âge de la sœur : à 6 ans elle avait 3 ans, moi 70 ans : 67 ans (3 ans d'écart constant)"
  ],
  "horaires": {
   "2026-10-31": [
@@ -766,6 +770,15 @@
    "story_a1": "20:12",
    "story_a2": "20:43",
    "note": "Dimanche. Stock vide (021 ignorée) : 123 + 124 fabriquées. Minutes différentes de la veille (10:23/18:49). 123 : appel « enregistre » ; 124 : appel « envoie »."
+  },
+  "2026-12-28": {
+   "reel_125": "10:41",
+   "reel_126": "19:14",
+   "story_q1": "11:11",
+   "story_q2": "19:44",
+   "story_a1": "20:24",
+   "story_a2": "21:02",
+   "note": "Lundi. Stock vide (021 ignorée) : 125 + 126 fabriquées. Minutes différentes de la veille (11:07/18:26). 125 : appel « enregistre » ; 126 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -1248,6 +1261,18 @@
    "accroche": "Un chasseur croise un ours. De quelle couleur ?",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 55.83
+  },
+  "125": {
+   "type": "théorie des jeux / symétrie (table ronde, pièces, stratégie gagnante)",
+   "accroche": "Sur cette table ronde, tu gagnes toujours !",
+   "appel": "enregistre",
+   "duree_s": 58.54
+  },
+  "126": {
+   "type": "probabilités / moyennes (paradoxe de l'inspection, bus irréguliers, intuition piégée)",
+   "accroche": "Un bus toutes les dix minutes : attente moyenne ?",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 65.08
   }
  }
 }
