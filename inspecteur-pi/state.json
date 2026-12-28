@@ -1,5 +1,5 @@
 {
- "next_number": 127,
+ "next_number": 129,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -126,7 +126,9 @@
   "123": "deux entiers au hasard : proba qu'ils soient premiers entre eux = 6/pi^2 ≈ 61 % (facteurs premiers : (1-1/4)(1-1/9)(1-1/25)... ; 8 et 9 aucun diviseur commun, 6 et 9 partagent 3)",
   "124": "chasseur qui marche 1 km sud, 1 km est, 1 km nord et revient au départ : il est au pôle Nord, l'ours est blanc (l'est = tourner autour du pôle)",
   "125": "jeu de la table ronde (pièces identiques posées à tour de rôle, sans contact ni débord) : le premier joueur gagne en posant sa pièce au centre puis en jouant la symétrique de chaque coup adverse (par rapport au centre) ; la place symétrique est toujours libre car le centre est occupé",
-  "126": "paradoxe du bus (inspection) : bus avec écarts alternés de 2 et 18 minutes (10 en moyenne), arrivée au hasard : attente moyenne = 0,9 x 9 + 0,1 x 1 = 8,2 min (pas 5) ; plus les bus sont irréguliers, plus on attend"
+  "126": "paradoxe du bus (inspection) : bus avec écarts alternés de 2 et 18 minutes (10 en moyenne), arrivée au hasard : attente moyenne = 0,9 x 9 + 0,1 x 1 = 8,2 min (pas 5) ; plus les bus sont irréguliers, plus on attend",
+  "127": "le plus grand nombre avec trois 9 : 9^(9^9) (tour d'exposants lue de haut en bas ; 9^9 = 387 420 489, résultat à plus de 369 millions de chiffres, ≈ 4,28 x 10^369693099 ; bien plus grand que 999 ou 9^99 ; lu de gauche à droite on n'aurait que 9^81)",
+  "128": "les deux urnes (50 blanches, 50 noires, tirage les yeux bandés dans une urne choisie au hasard) : une seule blanche seule dans l'urne 1 et les 99 autres billes dans l'urne 2 → 1/2 x 1 + 1/2 x 49/99 ≈ 74,7 % (au lieu de 50 % en répartissant moitié-moitié)"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -252,7 +254,9 @@
   "pièce tombée 5 fois sur pile : 6e lancer = 1 chance sur 2 (pas de mémoire)",
   "grand triangle partagé en 4 petits triangles (milieux des côtés) : 5 triangles (4 petits + 1 grand)",
   "aire d'un rectangle dont longueur et largeur sont doublées : x 4 (pas x 2)",
-  "âge de la sœur : à 6 ans elle avait 3 ans, moi 70 ans : 67 ans (3 ans d'écart constant)"
+  "âge de la sœur : à 6 ans elle avait 3 ans, moi 70 ans : 67 ans (3 ans d'écart constant)",
+  "suite 3, 6, 11, 18, 27 : 38 (on ajoute 3, 5, 7, 9, 11 ; n² + 2)",
+  "3 chats attrapent 3 souris en 3 minutes : 3 chats suffisent pour 100 souris en 100 minutes (1 chat = 1 souris en 3 min)"
  ],
  "horaires": {
   "2026-10-31": [
@@ -779,6 +783,15 @@
    "story_a1": "20:24",
    "story_a2": "21:02",
    "note": "Lundi. Stock vide (021 ignorée) : 125 + 126 fabriquées. Minutes différentes de la veille (11:07/18:26). 125 : appel « enregistre » ; 126 : appel « envoie »."
+  },
+  "2026-12-29": {
+   "reel_127": "12:08",
+   "reel_128": "18:37",
+   "story_q1": "12:38",
+   "story_q2": "19:07",
+   "story_a1": "20:19",
+   "story_a2": "20:52",
+   "note": "Mardi. Stock vide (021 ignorée) : 127 + 128 fabriquées. Minutes différentes de la veille (10:41/19:14). 127 : appel « enregistre » ; 128 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -1273,6 +1286,18 @@
    "accroche": "Un bus toutes les dix minutes : attente moyenne ?",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 65.08
+  },
+  "127": {
+   "type": "arithmétique / puissances (plus grand nombre avec trois 9, tour d'exposants, intuition piégée)",
+   "accroche": "Trois neuf : le plus grand nombre possible ?",
+   "appel": "enregistre",
+   "duree_s": 67.29
+  },
+  "128": {
+   "type": "probabilités / stratégie (deux urnes, billes blanches et noires, intuition piégée)",
+   "accroche": "Ta liberté dépend d'une bille blanche !",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 63.25
   }
  }
 }
