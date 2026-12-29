@@ -1,5 +1,5 @@
 {
- "next_number": 129,
+ "next_number": 131,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -128,7 +128,9 @@
   "125": "jeu de la table ronde (pièces identiques posées à tour de rôle, sans contact ni débord) : le premier joueur gagne en posant sa pièce au centre puis en jouant la symétrique de chaque coup adverse (par rapport au centre) ; la place symétrique est toujours libre car le centre est occupé",
   "126": "paradoxe du bus (inspection) : bus avec écarts alternés de 2 et 18 minutes (10 en moyenne), arrivée au hasard : attente moyenne = 0,9 x 9 + 0,1 x 1 = 8,2 min (pas 5) ; plus les bus sont irréguliers, plus on attend",
   "127": "le plus grand nombre avec trois 9 : 9^(9^9) (tour d'exposants lue de haut en bas ; 9^9 = 387 420 489, résultat à plus de 369 millions de chiffres, ≈ 4,28 x 10^369693099 ; bien plus grand que 999 ou 9^99 ; lu de gauche à droite on n'aurait que 9^81)",
-  "128": "les deux urnes (50 blanches, 50 noires, tirage les yeux bandés dans une urne choisie au hasard) : une seule blanche seule dans l'urne 1 et les 99 autres billes dans l'urne 2 → 1/2 x 1 + 1/2 x 49/99 ≈ 74,7 % (au lieu de 50 % en répartissant moitié-moitié)"
+  "128": "les deux urnes (50 blanches, 50 noires, tirage les yeux bandés dans une urne choisie au hasard) : une seule blanche seule dans l'urne 1 et les 99 autres billes dans l'urne 2 → 1/2 x 1 + 1/2 x 49/99 ≈ 74,7 % (au lieu de 50 % en répartissant moitié-moitié)",
+  "129": "vendredi 13 : aucune année sans vendredi 13 (le 1er du mois tombe sur les 7 jours de la semaine au fil des 12 mois ; 1 à 3 vendredis 13 par an ; 2027 : un seul, en août)",
+  "130": "bouteille dans la rivière : bateau qui remonte, bouteille tombée sous un pont, demi-tour après 10 min, rattrapée 1 km plus bas : courant = 3 km/h (référentiel de l'eau : 10 min aller + 10 min retour, 1 km en 20 min)"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -256,7 +258,9 @@
   "aire d'un rectangle dont longueur et largeur sont doublées : x 4 (pas x 2)",
   "âge de la sœur : à 6 ans elle avait 3 ans, moi 70 ans : 67 ans (3 ans d'écart constant)",
   "suite 3, 6, 11, 18, 27 : 38 (on ajoute 3, 5, 7, 9, 11 ; n² + 2)",
-  "3 chats attrapent 3 souris en 3 minutes : 3 chats suffisent pour 100 souris en 100 minutes (1 chat = 1 souris en 3 min)"
+  "3 chats attrapent 3 souris en 3 minutes : 3 chats suffisent pour 100 souris en 100 minutes (1 chat = 1 souris en 3 min)",
+  "nombre à 2 chiffres, somme 9, à l'envers +27 : 36 (63 - 36 = 27)",
+  "suite 1, 2, 4, 8, 16 (régions d'un cercle avec n points reliés) : 31 et non 32 (1 + 15 + 15)"
  ],
  "horaires": {
   "2026-10-31": [
@@ -792,6 +796,15 @@
    "story_a1": "20:19",
    "story_a2": "20:52",
    "note": "Mardi. Stock vide (021 ignorée) : 127 + 128 fabriquées. Minutes différentes de la veille (10:41/19:14). 127 : appel « enregistre » ; 128 : appel « envoie »."
+  },
+  "2026-12-30": {
+   "reel_129": "10:34",
+   "reel_130": "18:52",
+   "story_q1": "11:04",
+   "story_q2": "19:22",
+   "story_a1": "20:11",
+   "story_a2": "20:47",
+   "note": "Mercredi. Stock vide (021 ignorée) : 129 + 130 fabriquées. Minutes différentes de la veille (12:08/18:37). 129 : appel « enregistre » ; 130 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -1298,6 +1311,18 @@
    "accroche": "Ta liberté dépend d'une bille blanche !",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 63.25
+  },
+  "129": {
+   "type": "calendrier / arithmétique modulaire (vendredi 13, intuition piégée)",
+   "accroche": "Vendredi 13 : peut-on y échapper ?",
+   "appel": "enregistre",
+   "duree_s": 62.83
+  },
+  "130": {
+   "type": "physique / mouvement relatif (bouteille dans la rivière, référentiel de l'eau, intuition piégée)",
+   "accroche": "Une bouteille tombe à l'eau : vite !",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 63.5
   }
  }
 }
