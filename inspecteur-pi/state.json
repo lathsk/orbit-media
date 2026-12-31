@@ -1,5 +1,5 @@
 {
- "next_number": 133,
+ "next_number": 135,
  "published_or_made": {
   "001": "chameaux (héritage de chameaux)",
   "002": "énigme (voir miniatures)",
@@ -132,7 +132,9 @@
   "129": "vendredi 13 : aucune année sans vendredi 13 (le 1er du mois tombe sur les 7 jours de la semaine au fil des 12 mois ; 1 à 3 vendredis 13 par an ; 2027 : un seul, en août)",
   "130": "bouteille dans la rivière : bateau qui remonte, bouteille tombée sous un pont, demi-tour après 10 min, rattrapée 1 km plus bas : courant = 3 km/h (référentiel de l'eau : 10 min aller + 10 min retour, 1 km en 20 min)",
   "131": "couronne entre deux cercles concentriques : corde de 10 cm du grand cercle tangente au petit : aire = pi x 5² = 25 pi ≈ 78,5 cm² quels que soient les rayons (R² - r² = 5², triangle rectangle centre-milieu de la corde-bout)",
-  "132": "cent élèves, 70/75/80/85 aiment 4 goûts : au minimum 10 aiment les quatre (ceux qui n'aiment pas : 30+25+20+15 = 90 au plus, il en reste au moins 10)"
+  "132": "cent élèves, 70/75/80/85 aiment 4 goûts : au minimum 10 aiment les quatre (ceux qui n'aiment pas : 30+25+20+15 = 90 au plus, il en reste au moins 10)",
+  "133": "cinq engrenages en anneau fermé, le 1er tourne dans le sens des aiguilles : tout se bloque (deux engrenages en contact tournent en sens inverse ; nombre impair en anneau = impossible, pair = ça tourne)",
+  "134": "problème des partis (Pascal-Fermat) : premier à 3 manches gagne 100 euros, arrêt à 2-1 pour Léa : partage 75/25 (2 manches fictives de plus, 4 cas équiprobables, Marc ne gagne que dans 1 cas ; pas 67/33)"
  },
  "also_made_not_published": [
   "anniversaire de la directrice (type Cheryl) - jugé trop connu"
@@ -264,7 +266,9 @@
   "nombre à 2 chiffres, somme 9, à l'envers +27 : 36 (63 - 36 = 27)",
   "suite 1, 2, 4, 8, 16 (régions d'un cercle avec n points reliés) : 31 et non 32 (1 + 15 + 15)",
   "demi-douzaine de douzaines : 72 (6 x 12)",
-  "A, Z, E, R, T : Y (1re ligne du clavier AZERTY)"
+  "A, Z, E, R, T : Y (1re ligne du clavier AZERTY)",
+  "combien de mois ont 31 jours : 7 (pas 6)",
+  "je voyage autour du monde en restant dans mon coin : un timbre"
  ],
  "horaires": {
   "2026-10-31": [
@@ -818,6 +822,15 @@
    "story_a1": "20:16",
    "story_a2": "20:49",
    "note": "Jeudi 31/12. Stock vide (021 ignorée) : 131 + 132 fabriquées. Minutes différentes de la veille (10:34/18:52). 131 : appel « enregistre » ; 132 : appel « envoie »."
+  },
+  "2027-01-01": {
+   "reel_133": "10:47",
+   "reel_134": "19:08",
+   "story_q1": "11:17",
+   "story_q2": "19:38",
+   "story_a1": "20:09",
+   "story_a2": "20:41",
+   "note": "Vendredi 01/01. Stock vide (021 ignorée) : 133 + 134 fabriquées. Minutes différentes de la veille (11:16/18:23). 133 : appel « enregistre » ; 134 : appel « envoie »."
   }
  },
  "boost_tracking": {
@@ -1348,6 +1361,18 @@
    "accroche": "Cent élèves : au minimum, combien aiment tout ?",
    "appel": "envoie (à quelqu'un qui va se tromper)",
    "duree_s": 59.17
+  },
+  "133": {
+   "type": "mécanique / parité (engrenages en anneau, intuition piégée)",
+   "accroche": "Cinq engrenages en cercle : ça tourne ?",
+   "appel": "enregistre",
+   "duree_s": 64.29
+  },
+  "134": {
+   "type": "probabilités (problème des partis, partage 75/25, intuition piégée)",
+   "accroche": "Partie interrompue : comment partager cent euros ?",
+   "appel": "envoie (à quelqu'un qui va se tromper)",
+   "duree_s": 58.42
   }
  }
 }
